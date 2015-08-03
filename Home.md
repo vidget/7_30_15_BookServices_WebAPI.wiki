@@ -16,11 +16,16 @@ Unit 3 Lab 2
 Unit 3 Lab 3 Seed the Database
 
 1.) What class handles seeding the database?
- In the Migrations folder the Configuration.cs 
+  In the Migrations folder the Configuration.cs 
 
 2.)What method do you use to add initial data?
- Seed()
+  Seed()
 
 3.)How do you make sure you don't have the data twice
+  AddOrUpdate() method checks to see if we already have the data. 
 
-AddOrUpdate() method checks to see if we already have the data. 
+Unit 3 Lab 4 Seeding the Database
+
+1.)Describe how you display SQL queries in the debug console.
+
+  Adding this code: this.Database.Log = s => System.Diagnostics.Debug.WriteLine(s);
