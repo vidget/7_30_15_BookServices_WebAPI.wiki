@@ -12,3 +12,15 @@ Unit 3 Lab 2
 3. What model types did you create, and what do they store?
  Author stores Id & name
  Book stores Id, Title, Year, Price, Genre, AuthorId & Author
+
+Unit 3 Lab 3 Seed the Database
+
+1.) What class handles seeding the database?
+ In the Migrations folder the Configuration.cs 
+
+2.)What method do you use to add initial data?
+ Seed()
+
+3.)How do you make sure you don't have the data twice
+
+AddOrUpdate() method checks to see if we already have the data. 
