@@ -41,3 +41,4 @@ Unit 3 Lab 4 Seeding the Database
 4.)How does Entity Framework map key relationships? What are the Model object properties?
 
 5.) What problems are caused by Circular References?
+   A circular reference is a series of references where the last object references the first, resulting in a    closed loop.
