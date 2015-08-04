@@ -42,3 +42,23 @@ Unit 3 Lab 4 Seeding the Database
 
 5.) What problems are caused by Circular References?
    A circular reference is a series of references where the last object references the first, resulting in a    closed loop.
+
+Unit 3 Lab 5 Seeding the Database
+
+1.)What does a select statement do?
+ A select statement is the first part of an SQL or LINQ query, where something from a table will be selected either a single value or rows of information. (Example Select * from Invoices) This selects all the rows in the invoice table and returns them.
+
+2.)What does the Reference() method do?
+
+3.)What does the Include() method do?
+
+Unit 3 Lab 6 Intro to Javascript
+
+1.)What does install-Package do?
+ It is used to install the knockout.js library into the project. It is done in the Package Console manager.
+
+2.)What is Knockout.js
+In Knockout, the observable class enables data-binding. When the contents of an observable change, the observable notifies all of the data-bound controls, so they can update themselves. 
+
+3.) What is a view model?
+  The view model is a JavaScript object that holds the models. The view model is a code abstraction of the UI. It   has no knowledge of the HTML representation. Instead, it represents abstract features of the view, such as "a list of books"
