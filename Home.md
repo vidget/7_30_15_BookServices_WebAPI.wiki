@@ -62,3 +62,12 @@ In Knockout, the observable class enables data-binding. When the contents of an 
 
 3.) What is a view model?
   The view model is a JavaScript object that holds the models. The view model is a code abstraction of the UI. It   has no knowledge of the HTML representation. Instead, it represents abstract features of the view, such as "a list of books"
+
+Unit 3 Lab 7 View Model Creation
+
+1.) What attribute makes a one way data binding?
+data-bind=
+2.) What attribute creates a list of elements
+<ul class="list-unstyled" data-bind="foreach: books">
+
+3.)What URL does the JavaScript use to load the data from the server? What method is called in your server code?
